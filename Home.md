@@ -1,2 +1,1 @@
-Welcome to the mlflow_example wiki!
-Testing webhook
+Webhook & azure function integration tests
